@@ -5,6 +5,7 @@ Currently below RNGs are provided:
 - Uniform
 - Exponential
 - Normal (Gauss)
+
 Each generator inherits from abstract class _random_.
 
 ## Usage
