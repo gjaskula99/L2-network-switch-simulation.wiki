@@ -18,6 +18,7 @@ Switch is operating with 8 ethernet interfaces which can be set to UP or DOWN st
 New frame can be created only if:
 - Interface is UP
 - Rx.idle is 0
+
 If buffer is full frame will be immediately lost.
 
 Interfaces that are UP will be generating frames in certain amount of time. It can be described as follows:
