@@ -39,7 +39,7 @@ where:
 All frames lengths are multiplies of 64 and will be between 64 to 1536. They are later treated as bytes.
 
 Target interface is described by the following formula:
-$$target = (int) (RNG() * 8.1);$$
+$$target = (int) (RNG() * 8.1)$$
 
 where:
 - (int) is casting floating point variable to integer
