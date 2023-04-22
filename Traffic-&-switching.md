@@ -23,7 +23,7 @@ If buffer is full frame will be immediately lost.
 Interfaces that are UP will be generating frames in certain amount of time. It can be described as follows:
 $$t = FrameLength + RNG() * 1000 + Constant$$
 
-where
+where:
 - FrameLength is length in bytes of corresponding frame
 - RNG() is value returned by chosen random number generator
 - Constant is *minimal delay between frames* value provided by the user
