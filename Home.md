@@ -1,6 +1,6 @@
 # L2 Network Switch Simulation
 
-**IN DEVELOPMENT**
+This software and documentation are still **IN DEVELOPMENT**.
 
 Contents:
 - [Classes](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Class-model)
