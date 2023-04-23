@@ -1,5 +1,3 @@
-# Class model
-
 Simulator consists of the following packages and classes:
 * buffer
    * Buffer - base for Rx and Tx
