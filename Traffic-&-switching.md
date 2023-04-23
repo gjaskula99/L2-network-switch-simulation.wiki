@@ -88,4 +88,5 @@ The idle time is equal to:
 $$t = length$$
 where:
 - length is length of transmitted frame
+
 Eventually frame is being removed from the system.
