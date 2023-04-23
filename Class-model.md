@@ -388,7 +388,15 @@ Arguments:
 
 Returned value - a double with Gauss distribution.
 
-## class Random
+## abstract class Random
+
+An abstract class used as base for other random numbers generators.
+
+### abstract public double getNext();
+
+Gets new random value from certain RNG.
+
+Returned value - a random double number
 
 ## class RxBuffer
 
