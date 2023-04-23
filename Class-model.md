@@ -163,3 +163,80 @@ Sets frame isBroadcast flag to true making it a broadcast frame.
 
 Returned value - none
 
+## Generator
+
+Obsolete and will be removed.
+
+
+## Interface
+
+Class representing an ethernet interface of the switch.
+
+Elements:
+* RxBuffer Rx;
+* TxBuffer Tx;
+
+There is an enum class _State_ declared inside which represents the state of the interface. It has 3 possible values:
+* INIT - interface is created
+* UP - interface is receiving and transmitting frames
+* DOWN - interface is not used
+
+### Interface(int ID, int bufferSize)
+
+Constructor. Calls buffers constructors and sets itself in INIT state.
+
+Arguments:
+* ID - number of interface in switch
+* bufferSize - size of buffers of interface
+
+Returned value - none
+
+### Interface(int ID, int bufferSize, int hosts)
+
+Constructor. Calls buffers constructors and sets itself in INIT state. Currently unused.
+
+Arguments:
+* ID - number of interface in switch
+* bufferSize - size of buffers of interface
+* hosts - number of hosts connected to this interface
+
+Returned value - none
+
+### int getHosts()
+Returns number of hosts. Currently unused.
+
+Returned value - integer containing number of connected hosts
+
+### int getID()
+
+Returns interface's ID.
+
+Returned value - integer representing ID.
+
+### State getState()
+
+Returns state of the interface.
+
+Returned value - enum State which represents interface state.
+
+### Boolean isDown()
+
+Checks if interface is down.
+
+Returned value - true if interface state is State.DOWN
+
+### Boolean isUp()
+
+Checks if interface is up.
+
+Returned value - true if interface state is State.UP
+
+### void setState(State s)
+
+Changes state of the interface.
+
+Arguments:
+* s - new state for the interface
+
+Returned value - none
+
