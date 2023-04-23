@@ -284,3 +284,82 @@ Returns string containing address in readable format (with dashes).
 
 Returned value - string with formatted MAC address
 
+## class MACTable
+
+MAC Table (also referred to as CAM Table) is holds MAC addresses used during frames switching process.
+
+### MACTable(int valid, int size)
+
+Constructor.
+
+Arguments:
+* valid - default validity for new entries. It will be decremented each iteration. Address will be removed if this value reaches 0.
+* size - maximum number of MAC addresses held in table at one time.
+
+Returned value - none
+
+### void decrement()
+
+Decrements validFor value for each entry.
+
+Returned value - none
+
+### boolean exists(MAC addr)
+
+Checks if given address is present in the table.
+
+Arguments:
+* addr - MAC address to be checked
+
+Returned value - true if addr is present in the table
+
+### void flush()
+
+Erases all content of table.
+
+Returned value - none
+
+### int getInterfaceByMAC(MAC addr)
+
+Finds an source interface number corresponding with given MAC address.
+
+Arguments:
+* addr - MAC address to be checked
+
+Returned value - number of interface which corresponds with given address
+
+### void isAlive(l2.MAC Mac)
+
+Restores default value of validFor if given address is present in the table. Does nothing if address does not exist.
+
+Arguments:
+* Mac - address to be checked and refreshed
+
+Returned value - none
+
+### String listTable()
+
+Returns a string presenting content of table.
+
+Returned value - formatted string with address, their interfaces and validFor time
+
+### void pop()
+
+See: void validate()
+
+### boolean push(MAC addr, int inter)
+
+Adds new entry to the table.
+
+Arguments:
+* addr - MAC address to be inserted
+* inter - source interface ID to be linked with this MAC address
+
+Returned value - true if successfully added, false if table is full
+
+### void validate()
+
+Removes entries which validFor value is equal or smaller than 0.
+
+Returned value - none
+
