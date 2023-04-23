@@ -1,5 +1,3 @@
-# Random number generators
-
 Simulator is equipped with numerous RNGs that can be chosen by user to perform different operations.
 Currently below RNGs are provided:
 - Uniform
