@@ -388,3 +388,28 @@ Arguments:
 
 Returned value - a double with Gauss distribution.
 
+## class Random
+
+## class RxBuffer
+
+## class Simulator
+
+## class Switch
+
+## class TxBuffer
+
+## class Uniform extends Random
+
+Class implementing random numbers generator with uniform distribution. Inherits from class Random.
+
+### Uniform()
+
+Constructor.
+
+Returned value - none
+
+### double getNext()
+
+Get new value from RNG.
+
+Returned value - random double with uniform distribution.
