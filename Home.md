@@ -16,5 +16,5 @@ In both cases simulator took about 0,5 GB when running with all interfaces UP fo
 
 It is suggested to run with at least:
 - Modern multi-core CPU
-- At least 1 GB of RAM for short simulating time
+- 1 GB of RAM for short simulating time
 - Java Run Environment 19
