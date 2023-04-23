@@ -135,19 +135,19 @@ Checks if frame is a broadcast or unicast frame.
 
 Returned value - returns true if frame is broadcast, false if it is unicast
 
-### l2.MAC getDestination()
+### MAC getDestination()
 
 Returns MAC address of destination interface.
 
-Returned value - MAC object referring to destination interface.
+Returned value - MAC object referring to destination interface
 
 ### int getLength()
 
 Returns length of the frame.
 
-Returned value - integer representing frame's length. Between 64 and 1536.
+Returned value - integer representing frame's length. Between 64 and 1536
 
-### l2.MAC getSource()
+### MAC getSource()
 
 Returns MAC address of source interface.
 
