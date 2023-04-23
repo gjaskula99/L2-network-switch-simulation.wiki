@@ -240,3 +240,47 @@ Arguments:
 
 Returned value - none
 
+## class MAC
+
+Class representing Medium Access Control (MAC) address. Address itself is held as char array with size of 12. Note that dashes are not present in array.
+
+### MAC()
+
+Constructor. Sets address to FF-FF-FF-FF-FF-FF.
+
+Returned value - none
+
+### MAC(int interfaceID, int hostID)
+
+Constructor. Creates following address: 17-28-18-00-0<InterfaceID>-0<HostID>.
+
+Arguments:
+* interfaceID - ID of corresponding interface
+* hostID - unused
+
+Returned value - none
+
+### char getInterface()
+
+Gets a character which represents address' interface.
+
+Returned value - character which hold interface ID
+
+### char getHost()
+
+Gets a character which represents address' host. Unused.
+
+Returned value - character which hold host ID
+
+### char[] getMAC()
+
+Gets an array containing MAC address.
+
+Returned value - char array containing elements of address. Length is always 12.
+
+### String getString()
+
+Returns string containing address in readable format (with dashes).
+
+Returned value - string with formatted MAC address
+
