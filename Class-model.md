@@ -17,3 +17,7 @@ Simulator consists of the following packages and classes:
 * traffic
    * Frame - datagram
    * Generator - obsolete, will be removed
+
+# Objects and methods description
+
+Coming soon
