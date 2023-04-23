@@ -101,7 +101,7 @@ Returned value - random double with exponential distribution.
 
 Class representing a frame - layer 2 data unit.
 
-### public Frame()
+### Frame()
 
 Constructor. Set length to 0 and creates new MAC addresses filled with Fs.
 
@@ -392,7 +392,7 @@ Returned value - a double with Gauss distribution.
 
 An abstract class used as base for other random numbers generators.
 
-### abstract public double getNext();
+### abstract double getNext();
 
 Gets new random value from certain RNG.
 
