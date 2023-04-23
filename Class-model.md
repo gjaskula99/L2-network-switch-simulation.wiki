@@ -363,3 +363,28 @@ Removes entries which validFor value is equal or smaller than 0.
 
 Returned value - none
 
+## class Normal extends Random
+
+Random numbers generators with normal (Gauss) distribution.
+
+### Normal()
+
+Constructor.
+
+Returned value - none
+
+### double getNext()
+
+Gets a random number.
+
+Returned value - a double with Gauss distribution.
+
+### double getNext(Integer n)
+
+Gets a random number.
+
+Arguments:
+* n - indicates how many values are being used to compute returned value.
+
+Returned value - a double with Gauss distribution.
+
