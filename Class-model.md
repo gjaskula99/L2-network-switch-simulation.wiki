@@ -332,7 +332,7 @@ Returned value - none
 
 ### int getInterfaceByMAC(MAC addr)
 
-Finds an source interface number corresponding with given MAC address.
+Finds a source interface number corresponding with given MAC address.
 
 Arguments:
 * addr - MAC address to be checked
@@ -558,7 +558,7 @@ Returned value - none
 
 ## class Switch
 
-Class representing physical L2 network unmanaged switched.
+Class representing physical L2 network unmanaged switch.
 
 Elements:
 * Interface[] ethernet - an array of interfaces. Default size is 8.
