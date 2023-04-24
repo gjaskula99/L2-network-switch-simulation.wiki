@@ -409,7 +409,64 @@ Gets new random value from certain RNG.
 
 Returned value - a random double number
 
-## class RxBuffer
+## class RxBuffer extends Buffer
+
+Implements input (ingress) buffer of each interface. This class is also responsible for the traffic generation. There is an additional array representing number of bytes received for the each frame but it is not in use.
+
+Elements:
+* int Idle - represents a time after which next frame can be received (generated)
+
+### RxBuffer(int size)
+
+Constructor.
+
+Arguments:
+* size - maximum number of elements to be held in the buffer
+
+Returned value - none
+
+### int getStatus(int index)
+
+Gets a state of frame in certain place in the buffer. Unused.
+
+Arguments:
+* index - index of element in the buffer
+
+Returned value - int representing how much bytes has been received
+
+### Frame pop()
+
+Removes frame from index 0.
+
+Returned value - frame that has been removed
+
+### boolean push(Frame f)
+
+Adds new frame to the buffer.
+
+Arguments:
+* f - frame to be added
+
+Returned value - true if successfully added frame to the buffer
+
+### void setStatus(int index, int newStatus)
+
+Seta state of frame in certain place in the buffer to the state given as argument. Unused.
+
+Arguments:
+* index - index of element in the buffer
+* newStatus - int representing new frame status
+
+Returned value - none
+
+### boolean updateStatus(int index)
+
+Decrements a state of frame in certain place in the buffer. Unused.
+
+Arguments:
+* index - index of element in the buffer
+
+Returned value - true if state is 0 which means that frame has been fully received
 
 ## class Simulator
 
@@ -471,7 +528,7 @@ Currently implemented in class Simulator. Unused.
 
 Returned value - none
 
-## class TxBuffer
+## class TxBuffer extends Buffer
 
 ## class Uniform extends Random
 
