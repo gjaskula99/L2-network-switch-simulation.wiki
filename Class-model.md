@@ -174,12 +174,12 @@ Sets frame isBroadcast flag to true making it a broadcast frame.
 
 Returned value - none
 
-## Generator
+## class Generator
 
 Obsolete and will be removed.
 
 
-## Interface
+## class Interface
 
 Class representing an ethernet interface of the switch.
 
