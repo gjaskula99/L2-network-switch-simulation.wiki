@@ -530,6 +530,65 @@ Returned value - none
 
 ## class TxBuffer extends Buffer
 
+
+Implements output (egress) buffer of each interface. There is an additional array representing number of bytes transmitted for the each frame but it is not in use.
+
+Elements:
+* int Idle - represents a time after which next frame can be transmitted
+* intIdleSwitch - represents a time after which next frame can be moved from any Rx buffer to this buffer
+
+### TxBuffer(int size)
+
+Constructor.
+
+Arguments:
+* size - maximum number of elements to be held in the buffer
+
+Returned value - none
+
+### int getStatus(int index)
+
+Gets a state of frame in certain place in the buffer. Unused.
+
+Arguments:
+* index - index of element in the buffer
+
+Returned value - int representing how much bytes has been transmitted
+
+### Frame pop()
+
+Removes frame from index 0.
+
+Returned value - frame that has been removed
+
+### boolean push(Frame f)
+
+Adds new frame to the buffer.
+
+Arguments:
+* f - frame to be added
+
+Returned value - true if successfully added frame to the buffer
+
+### void setStatus(int index, int newStatus)
+
+Seta state of frame in certain place in the buffer to the state given as argument. Unused.
+
+Arguments:
+* index - index of element in the buffer
+* newStatus - int representing new frame status
+
+Returned value - none
+
+### boolean updateStatus(int index)
+
+Decrements a state of frame in certain place in the buffer. Unused.
+
+Arguments:
+* index - index of element in the buffer
+
+Returned value - true if state is 0 which means that frame has been fully received
+
 ## class Uniform extends Random
 
 Class implementing random numbers generator with uniform distribution. Inherits from class Random.
