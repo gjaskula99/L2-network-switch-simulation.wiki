@@ -36,6 +36,12 @@ Arguments:
 
 Returned value: none
 
+### void clear()
+
+Removes all elements from the buffer and sets currentSize to 0.
+
+Returned value - none
+
 ### boolean isEmpty()
 Checks if buffer is empty.
 
