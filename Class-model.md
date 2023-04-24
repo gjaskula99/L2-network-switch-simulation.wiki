@@ -101,6 +101,11 @@ Returned value - random double with exponential distribution.
 
 Class representing a frame - layer 2 data unit.
 
+Elements:
+* State state - obsolete
+
+State is enum {BLANK, INIT, RECEIVING, RECEIVED, SWITCINHG, SWITCHED, TRANSMITING, DONE, LOST}.
+
 ### Frame()
 
 Constructor. Set length to 0 and creates new MAC addresses filled with Fs.
