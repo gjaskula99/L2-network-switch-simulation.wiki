@@ -297,7 +297,7 @@ Returned value - string with formatted MAC address
 
 ## class MACTable
 
-MAC Table (also referred to as CAM Table) is holds MAC addresses used during frames switching process.
+MAC Table (also referred to as CAM Table) holds MAC addresses used during frames switching process.
 
 ### MACTable(int valid, int size)
 
