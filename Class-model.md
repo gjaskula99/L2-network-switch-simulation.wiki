@@ -468,7 +468,93 @@ Arguments:
 
 Returned value - true if state is 0 which means that frame has been fully received
 
-## class Simulator
+## class Simulator extends JFrame implements ActionListener
+
+Prime class which represents entire simulator and basically makes this thing work.
+
+Elements:
+* Global variables
+   * serialVersionUID
+   * static Simulator main - used for thread
+   * Integer time - time for which simulator will be running
+   * Thread thread - simulation thread
+   * Exponential handlingRng - RNG used for handling time if exponential is used
+   * Uniform lengthRng - RNG used for frame length if varied size is used
+   * enum RNGTYPE {UNIFORM, EXP, NORMAL} - variable declaration representing rng type used for traffic generation
+   * RNGTYPE rngSelected - RNG type chosen for traffic generation
+   * Boolean frameFixedSize - flag informing if frames are supposed to have same lengths. Default is true.
+* Constants
+   * static final Integer BUFFERSIZE - maximum size of buffer. Default is 10.
+   * static final Integer PORTNUMBER - number of ethernet ports. Defualt is 8.
+* Statistics
+   * double TotalLost - percentage of lost traffic
+   * double DataInVal - ammount of data generated in Mb
+   * double DataOutVal - ammount of data transmitted in Mb
+   * Integer handlingMode = value representing mode for handling time computing. 0 for instant, 1 for 10% etc.
+* Logic
+   * Switch mySwitch - switch used for simulation
+   * Random[] interfaceRNG - array of RNGs used by interfaces to generate traffic
+   * Uniform targetPortRNG - uniform RNG used for choosing destination interface
+* Multiple GUI elements that are not listed here
+
+### Simulator()
+
+Constructor.
+
+Returned value - none
+
+### void main(String[] args)
+
+Calls Simulator constructor.
+
+Returned value - none
+
+### class Task extends Thread
+
+Inner class used for multithreading.
+
+#### Task()
+
+Constructor.
+
+Returned value - none
+
+#### void run()
+
+Method where entire simulation takes place. Called after thread creation in action listener and interupted at the end.
+
+Returned value - none
+
+### void actionPerformed(ActionEvent e)
+
+Action listener.
+
+Arguments:
+* e - object representing event that called the listener
+
+Returned value - none
+
+### void disableGUI()
+
+Disables user interface and controls before starting simulation.
+
+Returned value - none
+
+### void enableGUI()
+
+Enables user interface and controls after stopping simulation.
+
+Returned value - none
+
+### void setStatus(String msg, Boolean isError)
+
+Changes status label on the top of the window and prints the same string to the CLI.
+
+Arguments:
+* msg - string to be printed
+* isError - if set to true JLabel color will be changed to red, otherwise is black
+
+Returned value - none
 
 ## class Switch
 
