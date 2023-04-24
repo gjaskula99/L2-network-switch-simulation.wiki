@@ -415,6 +415,62 @@ Returned value - a random double number
 
 ## class Switch
 
+Class representing physical L2 network unmanaged switched.
+
+Elements:
+* Interface[] ethernet - an array of interfaces. Default size is 8.
+* MACTable CAM - used to hold MAC addresses.
+
+### Switch(int buffer)
+
+Constructor.
+
+Arguments:
+* buffer - defines sizes of Rx and Tx buffer of swtich's interfaces
+
+Returned value - none
+
+### Switch(int buffer, int hosts, int CAMsize)
+
+Constructor.
+
+Arguments:
+* buffer - defines sizes of Rx and Tx buffer of swtich's interfaces
+* hosts - unused
+* CAMsize - maximum number of elements in CAM Table
+
+Returned value - none
+
+### Integer getNumberOfActiveInterfaces()
+
+Checks how many interfaces are in State.UP.
+
+Returned value - integer representing number of active interfaces. By default it's between 0 and 7.
+
+### void initializeRemainingInterfaces()
+
+Loops through all interfaces. If interface is in State.INIT it is changed to State.DOWN.
+
+Returned value - none
+
+### String listInterfaces()
+
+Gather information about all interfaces.
+
+Returned value - formatted string containing IDs and states
+
+### void receive()
+
+Currently implemented in class Simulator. Unused.
+
+Returned value - none
+
+### void transmit()
+
+Currently implemented in class Simulator. Unused.
+
+Returned value - none
+
 ## class TxBuffer
 
 ## class Uniform extends Random
