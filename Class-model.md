@@ -20,7 +20,7 @@ Simulator consists of the following packages and classes:
 
 # Objects and methods description
 
-Coming soon. **Only public elements are being described.**
+Please note: **only public elements are being described.**
 
 ## class Buffer
 
