@@ -7,7 +7,7 @@ Currently below RNGs are provided:
 Each generator inherits from abstract class _random_.
 
 ## Usage
-Each generator is called by method getNext() which returns a random double. All RNGs are based on Java-provided class Math.random and will be refer to as RANDOM. All results should be between 0 and 1 unless generator's parameters are changed.
+Each generator is called by method getNext() which returns a random double. All RNGs are based on Java-provided class Math.random and will be refer to as RANDOM. All uniform results should be between 0 and 1 unless generator's parameters are changed.
 
 ## Uniform
 $$r = RANDOM$$
