@@ -263,7 +263,7 @@ Returned value - none
 
 ### MAC(int interfaceID, int hostID)
 
-Constructor. Creates following address: 17-28-18-00-0<InterfaceID>-0<HostID>.
+Constructor. Creates following address: 17-28-18-00-0InterfaceID-0HostID.
 
 Arguments:
 * interfaceID - ID of corresponding interface
