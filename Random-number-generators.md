@@ -13,9 +13,9 @@ Each generator is called by method getNext() which returns a random double. All 
 $$r = RANDOM$$
 
 ## Exponential
-$$r = -lambda^(-1) * ln(RANDOM);$$
-where _lambda_ is a scaling parameter. By default 1 is being used.
+$$r = -\lambda^{(-1)} * ln(RANDOM);$$
+where $\lambda$ is a scaling parameter. By default 1 is being used.
 
 ## Normal
-$$\frac{\sum_{i=0}^n RANDOM}{n}$$
+$$\frac{\sum_{i=0}^{n} RANDOM}{n}$$
 where n is number of elements. By default 6 is being used.
