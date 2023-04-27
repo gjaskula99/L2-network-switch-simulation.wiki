@@ -11,6 +11,8 @@ After starting simulator operates in following stages:
 - Calculates final data and statistics
 - Interrupts the thread
 
+Switch is working in asynchronous mode - frame can be received and transmitted at any time. There is no direct corellation between time of receive and transmission. The basic time unit distinguished by the simulator is 1B (one byte), which is its primary level of operation.
+
 # Traffic generation
 
 Switch is operating with 8 ethernet interfaces which can be set to UP or DOWN state. If interface is in DOWN state it does not generate any traffic.
@@ -22,11 +24,11 @@ New frame can be created only if:
 If buffer is full frame will be immediately lost.
 
 Interfaces that are UP will be generating frames in certain amount of time. It can be described as follows:
-$$t = FrameLength + RNG() * 1000 + Constant$$
+$$t = FrameLength + RNG() + Constant$$
 
 where:
 - FrameLength is length in bytes of corresponding frame
-- RNG() is value returned by chosen random number generator
+- RNG() is value returned by chosen random number generator. If exponential lambda = 0.001 is being used
 - Constant is *minimal delay between frames* value provided by the user
 
 Interface will be idle for the time $t$. Frame is being put in Rx buffer of the interface and remains there unless switched.
@@ -73,7 +75,7 @@ $$t = length + RNG()$$
 
 where:
 - length is length of handled frame
-- RNG() is random number generator with exponential distrubition
+- RNG() is random number generator with exponential distrubition and lambda 0.001
 
 # Handling in cut through mode
 Not yet implemented.
@@ -89,4 +91,4 @@ $$t = length$$
 where:
 - length is length of transmitted frame
 
-Eventually frame is being removed from the system.
+Eventually frame is being removed from the system. Frames will be transmitted whenever above conditions are met.
