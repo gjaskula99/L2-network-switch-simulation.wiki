@@ -41,7 +41,7 @@ where:
 
 All frames lengths are multiplies of 64 and will be between 64 to 1536. They are later treated as bytes.
 
-Target interface is described by the following formula:
+Target interface is described by the following formula: <u>PENDING CHANGE - see [#2](https://github.com/gjaskula99/L2-network-switch-simulation/issues/2)</u>
 $$target = (int) (RNG() * 8.1)$$
 
 where:
