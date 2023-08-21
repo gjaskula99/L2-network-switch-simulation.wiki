@@ -690,3 +690,9 @@ Returned value - none
 Get new value from RNG.
 
 Returned value - random double with uniform distribution.
+
+### public int getNextInt(int min, int max)
+
+Get new integer value from RNG
+
+Returned value - random integer with uniform distribution from specified range.
