@@ -41,14 +41,15 @@ where:
 
 All frames lengths are multiplies of 64 and will be between 64 to 1536. They are later treated as bytes.
 
-Target interface is described by the following formula: <u>PENDING CHANGE - see [#2](https://github.com/gjaskula99/L2-network-switch-simulation/issues/2)</u>
-$$target = (int) (RNG() * 8.1)$$
+Target interface is described by the following formula: 
+
+$$target = RNG(min, max)$$
 
 where:
-- (int) is casting floating point variable to integer
-- RNG() is is value returned by chosen random number generator
+- RNG() is the integer value returned by chosen random number generator
+- min, max are range arguments of random value
 
-If target value is pointing on DOWN interface it is computed again. If target value is greater than 7 broadcast frame is being generated. About 10% of generated frames will be broadcast for 8.1.
+If target value is pointing on DOWN interface it is computed again. If target value is greater than 7 broadcast frame is being generated. Default arguments are 0 and 8.
 
 Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table.
 
