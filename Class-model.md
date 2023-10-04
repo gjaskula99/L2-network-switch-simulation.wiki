@@ -368,6 +368,14 @@ Arguments:
 
 Returned value - true if successfully added, false if table is full
 
+### void setDefaultValidity(Integer newVal)
+Change default validity for entries. This will apply only for new entries and refreshed ones.
+
+Arguments:
+* newVal - new defaultValidity
+
+Returned value - none
+
 ### void validate()
 
 Removes entries which validFor value is equal or smaller than 0.
