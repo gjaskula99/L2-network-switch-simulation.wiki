@@ -41,7 +41,7 @@ where:
 
 All frames lengths are multiplies of 64 and will be between 64 to 1536. They are later treated as bytes.
 
-Target interface is described by the following formula: 
+Uniform integer is being computed in range (0, 99). If it is smaller than broadcastTreshold frame will be marked as broadcast. Otherwise target interface will be described by the following formula: 
 
 $$target = RNG(min, max)$$
 
@@ -49,7 +49,7 @@ where:
 - RNG() is the integer value returned by chosen random number generator
 - min, max are range arguments of random value
 
-If target value is pointing on DOWN interface it is computed again. If target value is greater than 7 broadcast frame is being generated. Default arguments are 0 and 8.
+If target value is pointing on DOWN interface it is computed again. Default RNG arguments are 0 and 7.
 
 Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table.
 
