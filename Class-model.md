@@ -499,10 +499,14 @@ Elements:
    * double DataInVal - ammount of data generated in Mb
    * double DataOutVal - ammount of data transmitted in Mb
    * Integer handlingMode = value representing mode for handling time computing. 0 for instant, 1 for 10% etc.
+
 * Logic
    * Switch mySwitch - switch used for simulation
    * Random[] interfaceRNG - array of RNGs used by interfaces to generate traffic
    * Uniform targetPortRNG - uniform RNG used for choosing destination interface
+   * Uniform broadcastRNG - uniform RNG used to compute number of broadcast frames
+   * Integer broadcastTreshold - percent of broadcast frames generated
+   * Integer MACTimeToLive - Time To Live value for CAM table entries
 * Multiple GUI elements that are not listed here
 
 ### Simulator()
