@@ -79,7 +79,7 @@ where:
 - length is length of handled frame
 - RNG() is random number generator with exponential distrubition and lambda 0.001
 
-# Handling in cut through mode
+# Switching modes
 Not yet implemented.
 
 # Transmitting
