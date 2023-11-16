@@ -73,7 +73,7 @@ $$t = length + length / 2$$
 - for 100% of frame length
 $$t = length + length$$
 - for exponential mode
-$$t = length + RNG()$$
+$$t = length + Exp(0.001)$$
 
 where:
 - length is length of handled frame
