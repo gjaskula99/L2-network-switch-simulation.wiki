@@ -53,7 +53,8 @@ If target value is pointing on DOWN interface it is computed again. Default RNG 
 
 Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table.
 
-# Handling in store and forward mode
+# Handling
+
 In this stage simulator is moving frames between Rx buffer of source interface to the Tx buffer of destination interface. Fram can be switched only when:
 - Both source and destination interfaces are UP
 - Rx buffer is not empty
