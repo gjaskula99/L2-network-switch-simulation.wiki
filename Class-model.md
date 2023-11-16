@@ -578,7 +578,7 @@ Elements:
 
 ### Switch(int buffer)
 
-Constructor.
+Constructor. CAM size will be set to 32.
 
 Arguments:
 * buffer - defines sizes of Rx and Tx buffer of swtich's interfaces
@@ -592,7 +592,7 @@ Constructor.
 Arguments:
 * buffer - defines sizes of Rx and Tx buffer of swtich's interfaces
 * hosts - unused
-* CAMsize - maximum number of elements in CAM Table
+* CAMsize - maximum number of elements in CAM Table.
 
 Returned value - none
 
