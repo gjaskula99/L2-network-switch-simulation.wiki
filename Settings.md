@@ -47,6 +47,7 @@ If enabled it will modify the behaviour of eth0, which will be set to UP if disa
 * Destination MAC will be always set to broadcast
 * Up to 100 fake addresses can be generated with uniform distribution
 * If no space is left in buffer no more frames will be generated
+
 This setting allows to investigate device behaviour during the MAC flooding attack. As the number of fake frames is random they may fully occupy the CAM table, on the other hand it may happen that no entry will be fake one. It is recommended to adjust CAM TTL and re-run the simulator if so.
 
 ## CAM table entry TTL
