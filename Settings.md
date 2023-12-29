@@ -43,7 +43,7 @@ This setting allows the addition of extra time before new frame will be generate
 If enabled it will modify the behaviour of eth0, which will be set to UP if disabled beforehand. At the beginning of each simulator's iteration:
 * A random number of frames with non-existing MAC addresses will be created and pushed to eth0 ingress (Rx) buffer
 * Number of frames is computed by uniform RNG in range from 0 to BUFFERSIZE
-* Frames will have fake source MAC addresses starting with 21-37-69-12-34-<RAND>
+* Frames will have fake source MAC addresses starting with 21-37-69-12-34-RAND
 * Destination MAC will be always set to broadcast
 * Up to 100 fake addresses can be generated with uniform distribution
 * If no space is left in buffer no more frames will be generated
