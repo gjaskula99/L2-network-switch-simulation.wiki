@@ -76,7 +76,7 @@ where:
 - length is length of handled frame
 - RNG() is random number generator with exponential distribution and lambda 0.001
 
-Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table. If target address is not present in CAM table frame will be set to broadcast and pushed to all other interfaces.
+Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table. If target address is not present in CAM table frame will be set to broadcast and pushed to all other interfaces. If no memory is available new entry will not be added to the table.
 
 Frame can be pushed to egress (Tx) buffer only if there is a free cell in buffer's array. If no space is left loop will terminate and simulator will proceed to transmitting phase immediately. This applies also to broadcast frames where all target buffers must have space available. Broadcast can be forced to be pushed even if not all egress buffers have space available by enabling _Force broadcast pushing_ setting.
 
