@@ -50,6 +50,8 @@ If enabled it will modify the behaviour of eth0, which will be set to UP if disa
 
 This setting allows to investigate device behaviour during the MAC flooding attack. As the number of fake frames is random they may fully occupy the CAM table, on the other hand it may happen that no entry will be fake one. It is recommended to adjust CAM TTL and re-run the simulator if so.
 
+Please note that fake frames will occupy eth0 ingress which may result in additional losts on that interface due to running out of memory.
+
 ## CAM table entry TTL
 This setting determines how much time MAC address will be treated as valid and kept in CAM table. If it reaches zero, entry is removed. All values are decremented in the end of each simulator's iteration.
 
