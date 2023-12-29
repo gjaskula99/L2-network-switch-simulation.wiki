@@ -9,7 +9,7 @@ Can be changed by checkboxes under the switch. If checked interface is UP and wi
 This field determines how much real time (seconds) simulator will be running for. __This applies to REAL COMPUTING TIME, not the switch running time in terms of interface speed.__ Therefore amount of traffic may differ on different hardware.
 
 ## eth speed
-Determines the number of bytes to be processed in each [iteration](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Traffic-&-switching). Switch will receive n bytes, then switch n bytes and eventually transmit n bytes on each interface. If lower value being setting, the switch will head to next stage quicker, which may useful in some cases. If set to 1, switch will move to next stage after processing each byte. If no traffic is processed in certain iteration, it will still count as a byte.
+Determines the number of bytes to be processed in each [iteration](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Traffic-&-switching). Switch will receive n bytes, then switch n bytes and eventually transmit n bytes on each interface. If lower value being set, the switch will head to next stage quicker, which may useful in some cases. If set to 1, switch will move to next stage after processing each byte. If no traffic is processed in certain iteration, it will still count as a byte.
 
 ## Traffic generator type
 Changes the [RNG](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Random-number-generators) used to compute time after which new frame will be generated. Each active interface uses __its own RNG__. RNG parameters can be adjusted with two fields labeled _RNG parameters_.
