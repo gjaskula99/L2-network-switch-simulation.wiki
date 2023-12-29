@@ -27,6 +27,7 @@ This field determines how many frames will be generated as broadcast frames and 
 This settings alters the behaviour of switching mechanism as it normally requires all target interfaces to have free space to be able to switch broadcast frame. If enabled it allows switch to handle broadcast even if not all interfaces have space in egress (Tx) buffers. This will improve the switching performance but results in some broadcast frames being lost.
 
 __IMPORTANT__
+
 In some cases where incoming traffic is too intensive switch may stuck on switching broadcast traffic between interfaces. This will lead to a deadlock with all interfaces waiting for free memory in buffers and eventually with simulation failing. Enable this setting to prevent such case from occurring.
 
 ## Frame length
