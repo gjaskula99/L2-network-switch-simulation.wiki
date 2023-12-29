@@ -131,6 +131,12 @@ Arguments:
 
 Returned value - none
 
+### Frame(String mac)
+
+Creates new broadcast frame based on given MAC address which will be set as source. Frame length will be set to 64. Used in MAC flooding.
+
+Returned value - none
+
 ### Frame(int initLength, int sourceInterface, int sourceHost)
 Constructor. Generates a broadcast frame.
 
@@ -271,6 +277,12 @@ Arguments:
 
 Returned value - none
 
+### MAC(String address)
+
+Constructor. Creates address from string given as an argument and converts it to char array. String must have length of 12.
+
+Returned value - none
+
 ### char getInterface()
 
 Gets a character which represents address' interface.
@@ -338,6 +350,12 @@ Arguments:
 * addr - MAC address to be checked
 
 Returned value - number of interface which corresponds with given address
+
+### int getSize()
+
+Gets the size parameter from MAC table which holds information about current number of entries in that table.
+
+Returned value - integer representing number of entries
 
 ### void isAlive(l2.MAC Mac)
 
