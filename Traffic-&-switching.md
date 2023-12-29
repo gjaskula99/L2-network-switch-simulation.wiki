@@ -11,7 +11,7 @@ After starting simulator operates in following stages:
 - Calculates final data and statistics
 - Interrupts the thread
 
-Switch is working in asynchronous mode - frame can be received and transmitted at any time. There is no direct corellation between time of receive and transmission. The basic time unit distinguished by the simulator is 1B (one byte), which is its primary level of operation.
+Switch is working in asynchronous mode - frame can be received and transmitted at any time. There is no direct corellation between time of receive and transmission. The basic time unit distinguished by the simulator is 1B (one byte), which is its primary level of operation. Each stage (excluding update) is being run for specified amount of times where 1 iteration is understood as processing 1 byte of data. Number of bytes per loop run is specified by _eth speed_ parameter.
 
 # Traffic generation
 
@@ -51,14 +51,11 @@ where:
 
 If target value is pointing on DOWN interface it is computed again. Default RNG arguments are 0 and 7.
 
-Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table.
-
 # Handling
 
 In this stage simulator is moving frames between Rx buffer of source interface to the Tx buffer of destination interface. Fram can be switched only when:
 - Both source and destination interfaces are UP
 - Rx buffer is not empty
-- Tx buffer is not full
 - Tx.IdleSwitch is 0
 
 If above conditions are met, frame will be moved from Rx buffer to destination interface's Tx buffer. Tx.IdleSwitch value will be set to:
@@ -77,10 +74,18 @@ $$t = length + Exp(0.001)$$
 
 where:
 - length is length of handled frame
-- RNG() is random number generator with exponential distrubition and lambda 0.001
+- RNG() is random number generator with exponential distribution and lambda 0.001
+
+Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table. If target address is not present in CAM table frame will be set to broadcast and pushed to all other interfaces.
+
+Frame can be pushed to egress (Tx) buffer only if there is a free cell in buffer's array. If no space is left loop will terminate and simulator will proceed to transmitting phase immediately. This applies also to broadcast frames where all target buffers must have space available. Broadcast can be forced to be pushed even if not all egress buffers have space available by enabling _Force broadcast pushing_ setting.
 
 # Switching modes
-Not yet implemented.
+Switch can operate in two separate modes:
+* Cut-through (CT) - in this mode frame is being pushed to ingress (Rx) buffer of source interface immediately after being created. Therefore it can be handled instantly even before being completely received. This is a simplification from real life where switch must wait for header with MAC address to be received before starting to handle the frame.
+* Store&forward (SF) - in this mode frame is being pushed to the ingress (Rx) buffer after waiting given idle time. Eventually frame will be placed in a buffer when Rx.Idle will be equal to 1. Therefore frame will be handled after being fully received by switch. This mode is available only with fixed frame length as it needs to be computed beforehand.
+
+Please note that both modes can give similar results with intensive traffic.
 
 # Transmitting
 Transmission can take place only if:
