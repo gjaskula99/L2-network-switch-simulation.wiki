@@ -406,7 +406,7 @@ Random numbers generators with normal (Gauss) distribution.
 
 ### Normal()
 
-Constructor.
+Constructor. Uses 0.0 for both mean and deviation.
 
 Returned value - none
 
