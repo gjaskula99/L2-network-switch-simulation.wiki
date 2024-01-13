@@ -82,7 +82,7 @@ Also, in this stage CAM table is being updated. CAM is checked for presence of s
 
 Frame can be pushed to egress (Tx) buffer only if there is a free cell in buffer's array. If no space is left loop will terminate and simulator will proceed to transmitting phase immediately. This applies also to broadcast frames where all target buffers must have space available. Broadcast can be forced to be pushed even if not all egress buffers have space available by enabling _Force broadcast pushing_ setting.
 
-# Switching modes
+## Switching modes
 Switch can operate in two separate modes:
 * Cut-through (CT) - in this mode frame is being pushed to ingress (Rx) buffer of source interface immediately after being created. Therefore it can be handled instantly even before being completely received. This is a simplification from real life where switch must wait for header with MAC address to be received before starting to handle the frame.
 * Store&forward (SF) - in this mode frame is being pushed to the ingress (Rx) buffer after waiting given idle time. Eventually frame will be placed in a buffer when SF_Idle will be equal to 0, then proper Rx.Idle is being set to correspond with traffic intensity. Therefore frame will be handled after being fully received by switch. This mode is available only with fixed frame length as it needs to be computed beforehand.
