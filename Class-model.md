@@ -410,6 +410,12 @@ Constructor.
 
 Returned value - none
 
+### Normal(double m, double d)
+
+Constructor. m reflects the mean value, d reflects standard deviation.
+
+Returned value - none
+
 ### double getNext()
 
 Gets a random number.
@@ -421,7 +427,7 @@ Returned value - a double with Gauss distribution.
 Gets a random number.
 
 Arguments:
-* n - indicates how many values are being used to compute returned value.
+* n - indicates how many values are being used to compute returned value. The more the higher the accuracy.
 
 Returned value - a double with Gauss distribution.
 
