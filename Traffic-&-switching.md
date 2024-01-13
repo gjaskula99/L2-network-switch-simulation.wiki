@@ -53,6 +53,8 @@ If target value is pointing on DOWN interface it is computed again. Default RNG 
 
 # Handling
 
+The switching mechanism is based on the shared bus that can be used by each interface. Frequency of the bus is abstract - in the terms of simulation it is high enough to allow each interface to handle same amount of traffic. The amount depends on *eth speed* setting.
+
 In this stage simulator is moving frames between Rx buffer of source interface to the Tx buffer of destination interface. Fram can be switched only when:
 - Both source and destination interfaces are UP
 - Rx buffer is not empty
