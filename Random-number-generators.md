@@ -17,5 +17,5 @@ $$r = -\lambda^{(-1)} * ln(RANDOM);$$
 where $\lambda$ is a scaling parameter. By default 1 is being used.
 
 ## Normal
-$$\frac{\sum_{i=0}^{n} RANDOM}{n} + mean$$
-where n is number of elements. By default 6 is being used.
+$$( \frac{\sum_{i=0}^{n} RANDOM}{n} - 0,5) * 10 * deviation + mean$$
+where n is number of elements. By default 6 is being used. This is an empirical approximation. If not specified mean will be set to 0 and deviation to 1.
