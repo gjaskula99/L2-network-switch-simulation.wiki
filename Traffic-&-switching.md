@@ -49,7 +49,7 @@ where:
 - RNG() is the integer value returned by uniform random number generator
 - min, max are range arguments of random value
 
-If target value is pointing on DOWN interface it is computed again. Default RNG arguments are 0 and 7.
+If target value is pointing at DOWN interface it is computed again. Default RNG arguments are 0 and 7.
 
 # Handling
 
