@@ -46,7 +46,7 @@ Uniform integer is being computed in range (0, 99). If it is smaller than broadc
 $$target = RNG(min, max)$$
 
 where:
-- RNG() is the integer value returned by chosen random number generator
+- RNG() is the integer value returned by uniform random number generator
 - min, max are range arguments of random value
 
 If target value is pointing on DOWN interface it is computed again. Default RNG arguments are 0 and 7.
