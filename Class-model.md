@@ -9,6 +9,8 @@ Simulator consists of the following packages and classes:
    * MACTable - also referred to as CAM Table
    * Simulator - ACTUAL SIMULATOR
    * Switch - l2 network device
+* plot - provied support for chart generation
+   * XYLineChart - plotting two vectors in 2D
 * RNG - random number generators
    * Random - abstract base
    * Exponential
@@ -727,8 +729,25 @@ Get new value from RNG.
 
 Returned value - random double with uniform distribution.
 
-### public int getNextInt(int min, int max)
+### int getNextInt(int min, int max)
 
 Get new integer value from RNG
 
 Returned value - random integer with uniform distribution from specified range.
+
+## class XYLineChart
+
+This class provied support for generating a 2D chart from two vectors.
+
+### XYLineChart(Vector<Double> xData, Vector<Double> yData, String chartTitle, String xTitle, String yTitle)
+
+Creates a new 2D plot in separate window from doubles in vectors given as arguments. Labels are set to match next arguments.
+
+Arguments:
+* xData - data to be displayed on X axis
+* yData - data to be displayed on Y axis
+* chartTitle - string to be used as window's title and displayed above the chart
+* xTitle - displayed X axis label
+* yTitle - displayed Y axis label
+
+Returned value - none.
