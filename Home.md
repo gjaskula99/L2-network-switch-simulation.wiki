@@ -5,6 +5,7 @@ This software and documentation are still **IN DEVELOPMENT**.
 ## Contents
 - [Classes](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Class-model)
 - [RNGs](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Random-number-generators)
+- [Plotting charts](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Plotting-charts)
 - [Settings](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Settings)
 - [Traffic and switching](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Traffic-&-switching)
 
@@ -19,3 +20,4 @@ It is suggested to run with at least:
 - Modern multi-core CPU
 - 1 GB of RAM for short simulating time
 - Java Run Environment 19
+- JFreeChart 1.0.19 (Windows binaries provided in repo)
