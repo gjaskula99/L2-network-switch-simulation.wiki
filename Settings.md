@@ -57,3 +57,6 @@ This setting determines how much time MAC address will be treated as valid and k
 
 ## CAM table size
 This setting changes the number of entries (MACs) that can be present in the CAM table at one time. If there is no room in CAM table new address can not be added. Can be altered only via config.
+
+## Charts
+See: [Plotting charts](https://github.com/gjaskula99/L2-network-switch-simulation/wiki/Plotting-charts)
