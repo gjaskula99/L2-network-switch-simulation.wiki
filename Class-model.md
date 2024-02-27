@@ -512,11 +512,18 @@ Elements:
    * static Simulator main - used for thread
    * Integer time - time for which simulator will be running
    * Thread thread - simulation thread
+   * Boolean isRunning - check for simulation running
    * Exponential handlingRng - RNG used for handling time if exponential is used
    * Uniform lengthRng - RNG used for frame length if varied size is used
    * enum RNGTYPE {UNIFORM, EXP, NORMAL} - variable declaration representing rng type used for traffic generation
    * RNGTYPE rngSelected - RNG type chosen for traffic generation
    * Boolean frameFixedSize - flag informing if frames are supposed to have same lengths. Default is true.
+   * Integer INTERFACESPEED - how much data to handle in each stage
+   * Integer broadcastTreshold - percent of broadcast frames generated
+   * Integer MACTimeToLive - Time To Live value for CAM table entries
+   * Boolean MACFlooding - enable MAC attack mode
+   * Boolean CutThrough - switching mode
+   * Boolean forceBroadcastPush = push broadcast if not all engress buffers has memory left
 * Constants
    * static final Integer BUFFERSIZE - maximum size of buffer. Default is 10.
    * static final Integer PORTNUMBER - number of ethernet ports. Defualt is 8.
@@ -531,9 +538,8 @@ Elements:
    * Random[] interfaceRNG - array of RNGs used by interfaces to generate traffic
    * Uniform targetPortRNG - uniform RNG used for choosing destination interface
    * Uniform broadcastRNG - uniform RNG used to compute number of broadcast frames
-   * Integer broadcastTreshold - percent of broadcast frames generated
-   * Integer MACTimeToLive - Time To Live value for CAM table entries
 * Multiple GUI elements that are not listed here
+* Vectors containing data for charts plotting
 
 ### Simulator()
 
