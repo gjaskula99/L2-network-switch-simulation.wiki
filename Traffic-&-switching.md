@@ -76,7 +76,7 @@ $$t = length + Exp(\lambda)$$
 
 where:
 - length is length of handled frame
-- RNG() is random number generator with exponential distribution and lambda: 0.001, 0.001 or 0.1
+- RNG() is random number generator with exponential distribution and lambda: 0.001, 0.01 or 0.1
 
 Also, in this stage CAM table is being updated. CAM is checked for presence of source MAC address. If present its *validFor* value will be updated to default. If not it will be added to the table. If target address is not present in CAM table frame will be set to broadcast and pushed to all other interfaces. If no memory is available new entry will not be added to the table.
 
