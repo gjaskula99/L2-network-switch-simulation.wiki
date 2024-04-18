@@ -13,10 +13,10 @@ Simulator consists of the following packages and classes:
    * XYLineChart - plotting two vectors in 2D
 * RNG - random number generators
    * Random - abstract base
+   * Constant - not RNG at all
    * Exponential
    * Normal - also known as Gauss
    * Uniform
-   * Constant
 * traffic
    * Frame - datagram
    * Generator - obsolete, will be removed
