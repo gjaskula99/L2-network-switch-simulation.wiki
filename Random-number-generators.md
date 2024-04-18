@@ -19,3 +19,7 @@ where $\lambda$ is a scaling parameter. By default 1 is being used.
 ## Normal
 $$( \frac{\sum_{i=0}^{n} RANDOM}{n} - 0,5) * 10 * deviation + mean$$
 where n is number of elements. By default 6 is being used. This is an empirical approximation. If not specified mean will be set to 0 and deviation to 1.
+
+## Constant
+$$r = mean$$
+where mean is desired value. This RNG will always return the same value and is used to generate frames in constant times.
