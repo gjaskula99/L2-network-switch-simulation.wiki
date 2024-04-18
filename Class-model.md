@@ -16,6 +16,7 @@ Simulator consists of the following packages and classes:
    * Exponential
    * Normal - also known as Gauss
    * Uniform
+   * Constant
 * traffic
    * Frame - datagram
    * Generator - obsolete, will be removed
@@ -85,6 +86,26 @@ Arguments:
 * f - frame to be added
 
 Returned value: true if frame was successfully added
+
+
+## class Exponential extends Random
+
+Class implementing random numbers generator returning exact same value each time it is called. This class is not RNG at all and inherits from class Random to make further usage more convenient.
+
+### Constant(double mean)
+
+Constructor.
+
+Arguments:
+* Mean - expected value to be returned
+
+Returned value - none
+
+### double getNext()
+
+Get new value from RNG.
+
+Returned value - desired double.
 
 ## class Exponential extends Random
 
