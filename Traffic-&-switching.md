@@ -28,7 +28,7 @@ $$t = FrameLength + RNG() + Constant$$
 
 where:
 - FrameLength is length in bytes of corresponding frame
-- RNG() is value returned by chosen random number generator. If exponential lambda = 0.001 is being used
+- RNG() is value returned by chosen random number generator. If exponential lambda = 0.1 0.001 or 0.001 is being used
 - Constant is *minimal delay between frames* value provided by the user
 
 Interface will be idle for the time $t$. Frame is being put in Rx buffer of the interface and remains there unless switched.
