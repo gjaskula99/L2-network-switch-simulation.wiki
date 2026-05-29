@@ -88,7 +88,7 @@ Arguments:
 Returned value: true if frame was successfully added
 
 
-## class Exponential extends Random
+## class Constant extends Random
 
 Class implementing random numbers generator returning exact same value each time it is called. This class is not RNG at all and inherits from class Random to make further usage more convenient.
 
